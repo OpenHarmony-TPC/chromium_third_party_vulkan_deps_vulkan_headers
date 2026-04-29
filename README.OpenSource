@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "Vulkan-Headers",
+        "License": "Apache-2.0",
+        "License File": "LICENSES/Apache-2.0.txt",
+        "Version Number": "2fa203425eb4af9dfc6b03f97ef72b0b5bcb8350",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/KhronosGroup/Vulkan-Headers@2fa203425eb4af9dfc6b03f97ef72b0b5bcb8350",
+        "Description": "第三方软件vulkan-headers，Vulkan API头文件和注册表"
+    }
+]
